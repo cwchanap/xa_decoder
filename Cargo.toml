@@ -27,3 +27,7 @@ unexpected_cfgs = { level = "warn", check-cfg = ['cfg(wasm_bindgen_unstable_test
 [profile.release]
 # Tell `rustc` to optimize for small code size.
 opt-level = "s"
+
+# Reduce dev artifacts while retaining file:line panic backtraces.
+[profile.dev]
+debug = "line-tables-only"
